@@ -1,3 +1,5 @@
 .vs
 bin/
-odj/
+obj/
+WindowForms_Domain.slnx
+packages/
