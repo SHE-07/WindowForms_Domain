@@ -2,5 +2,5 @@
 bin/
 obj/
 Properties/
-packages.config
+
 WindowForms_Domain.csproj
